@@ -403,7 +403,7 @@ export const profile = {
 // the layer (role) it came from: hovering or focusing it lifts that layer out of the hero's stack; clicking opens its story.
 export const heroFixes: { problem: string; num: string; result: string; role: string }[] = [
   { problem: 'Numbers that swing', num: '96%', result: 'of months my team hit quota; deal size up\u00a035%', role: 'vessel-brand' },
-  { problem: 'New tools, old habits', num: '5–10', result: 'minutes of research per lead, down from 20\u2060–\u206030', role: 'visiativ' },
+  { problem: 'New tools, old habits', num: '5–10', result: 'minutes of research per lead, down from 15\u2060–\u206020', role: 'visiativ' },
   { problem: 'Customers drifting away', num: '+30%', result: 'recurring revenue across ~30 B2B accounts', role: 'apex-labs' },
   { problem: 'Starting from zero', num: '56', result: 'people in a company I co‑founded; ~90% of clients kept', role: 'right-choice' },
 ];

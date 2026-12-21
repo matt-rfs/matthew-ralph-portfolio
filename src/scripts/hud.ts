@@ -5,7 +5,7 @@
 //   minute track    property finance   250 ticks, one per unit
 //   sub-dial (9)    client operations  the account lifecycle, ~30 accounts
 //   sub-dial (3)    sales leadership   15 points around a coach (amber: a person decides)
-//   sub-dial (6)    enablement         the research timer, 20–30 → 5–10 minutes
+//   sub-dial (6)    enablement         the research timer, 15–20 → 5–10 minutes
 //   hands + jewel   AI                 the mechanism, still being built (amber jewel: a person makes the call)
 // Each layer is drawn white-on-transparent; the hologram shader (studio.ts) lights it. A second canvas carries the
 // layer's callout, shown only when that role is in focus.
@@ -147,11 +147,11 @@ function layer(id: string, g: G) {
       break;
     }
     case 'visiativ': {
-      // sub-dial at six: the research timer, 0–30 minutes; 20–30 faint, 5–10 bright
+      // sub-dial at six: the research timer, 0–30 minutes; 15–20 faint, 5–10 bright
       const s = SUB.low;
       circle(g, s.x, s.y, SUB_R + 6, ICE(0.28), 1.2);
       for (let k = 0; k < 30; k++) tick(g, s.x, s.y, at(k, 30), SUB_R - (k % 5 === 0 ? 14 : 8), SUB_R, ICE(k % 5 === 0 ? 0.8 : 0.4), k % 5 === 0 ? 2 : 1);
-      arc(g, s.x, s.y, SUB_R - 22, at(20, 30), at(30, 30), ICE(0.25), 5);
+      arc(g, s.x, s.y, SUB_R - 22, at(15, 30), at(20, 30), ICE(0.25), 5);
       arc(g, s.x, s.y, SUB_R - 22, at(5, 30), at(10, 30), TEAL(1), 6);
       dot(g, s.x, s.y, 4, ICE(0.9));
       break;
@@ -189,7 +189,7 @@ const CALLOUT: Record<string, { to: [number, number]; side: 'l' | 'r'; y: number
   wasatch: { to: [C.x - 303 * Math.cos(Math.PI / 6), C.y + 303 * Math.sin(Math.PI / 6)], side: 'l', y: 660, lines: ['250 UNITS', '92–95% OCCUPIED'] },
   'apex-labs': { to: [SUB.left.x - SUB_R, SUB.left.y], side: 'l', y: 400, lines: ['~30 ACCOUNTS', '+30% RECURRING'] },
   'vessel-brand': { to: [SUB.right.x + SUB_R, SUB.right.y], side: 'r', y: 400, lines: ['TEAM OF 15', '+35% DEAL SIZE'] },
-  visiativ: { to: [SUB.low.x + SUB_R * 0.7, SUB.low.y + SUB_R * 0.7], side: 'r', y: 680, lines: ['RESEARCH PER LEAD', '20–30 → 5–10 MIN'] },
+  visiativ: { to: [SUB.low.x + SUB_R * 0.7, SUB.low.y + SUB_R * 0.7], side: 'r', y: 680, lines: ['RESEARCH PER LEAD', '15–20 → 5–10 MIN'] },
   'ai-systems': { to: [C.x + 18, C.y - 18], side: 'r', y: 130, lines: ['THE MECHANISM', 'STILL BUILDING'] },
 };
 
