@@ -168,12 +168,12 @@ export const roles: Role[] = [
       'New product lines launching, a $2M+ book of SMB accounts on annual renewals, and a sales team that needed consistent discovery and a clear value story.',
       'Drove consultative discovery, account planning and expansion conversations grounded in each customer’s goals, and coached the team on pipeline routines, product launches and account execution.',
       'A team of 15 who reported to me, mostly account executives plus a few BDMs; each AE carried about $60K in monthly quota. I owned hiring, goals, coaching, reviews and compensation.',
-      'Average deal size up about 35%, and the team hit quota in about 88% of months. I also managed a $2M+ portfolio of about 15–20 SMB accounts myself.',
+      'Average deal size up about 35%, and the team hit quota in about 96% of months. I also managed a $2M+ portfolio of about 15–20 SMB accounts myself.',
     ],
     numbers: [
       { value: '15', label: 'account executives led' },
       { value: '+35%', label: 'average deal size' },
-      { value: '~88%', label: 'of months, the team hit quota' },
+      { value: '~96%', label: 'of months, the team hit quota' },
     ],
     story: {
       headline: 'Kept an account a competitor was circling, without cutting the price',
@@ -201,7 +201,7 @@ export const roles: Role[] = [
       'Purchased leads of uneven quality reaching sellers, and prospecting and qualification that needed shared standards.',
       'Wrote playbooks for discovery, qualification and account research; ran recurring team training and one-to-one coaching on a steady operating cadence with Salesforce discipline. With IT, I co-designed and piloted an AI-assisted research step.',
       'About 60 people, including 30+ business development managers I enabled and coached (not direct reports), with each change coordinated across Sales, Marketing, Legal, IT and leadership.',
-      'Part of a broader program tied to 40% higher conversion and 30% faster ramp, with $2.5M+ in quarterly pipeline supported. Research time per lead fell from 20–30 minutes to 5–10, time the BDMs got back for selling.',
+      'Part of a broader program tied to 40% higher conversion and 30% faster ramp, with $2.5M+ in quarterly pipeline supported. Research time per lead fell from 15–20 minutes to 5–10, time the BDMs got back for selling.',
     ],
     numbers: [
       { value: '+40%', label: 'conversion, broader program' },
@@ -242,7 +242,7 @@ export const roles: Role[] = [
 // The problems most revenue and customer teams have, each with my result and a link to how I did it.
 export const solved = [
   { problem: 'A renewal at risk to a competitor', result: 'Kept, without discounting', role: 'vessel-brand', href: '#vessel-brand-story' },
-  { problem: 'Sellers spending 20–30 minutes researching each purchased lead', result: 'Cut to 5–10 minutes, adopted by 30+ BDMs', role: 'visiativ', href: '#visiativ-story' },
+  { problem: 'Sellers spending 15–20 minutes researching each purchased lead', result: 'Cut to 5–10 minutes, adopted by 30+ BDMs', role: 'visiativ', href: '#visiativ-story' },
   { problem: 'Growing deal size across an existing book', result: 'Average deal size up ~35%', role: 'vessel-brand', href: '#vessel-brand' },
   { problem: 'Recurring revenue across ~30 B2B accounts', result: 'Up ~30% through retention, expansion and new accounts', role: 'apex-labs', href: '#apex-labs-story' },
   { problem: 'Seller conversion and ramp time', result: '+40% conversion and 30% faster ramp, as part of a broader program', role: 'visiativ', href: '#visiativ' },
@@ -319,7 +319,7 @@ export const lenses = [
     lit: ['visiativ', 'ai-systems'],
     need: 'For teams whose AI pilots haven’t yet become the way work gets done.',
     proof: [
-      'Co-designed an AI research step with IT inside a live sales workflow, piloted it, trained 30+ BDMs and got it adopted. Research time per lead fell from 20–30 minutes to 5–10, time the BDMs got back for selling.',
+      'Co-designed an AI research step with IT inside a live sales workflow, piloted it, trained 30+ BDMs and got it adopted. Research time per lead fell from 15–20 minutes to 5–10, time the BDMs got back for selling.',
       'Designs governed workflows with stages, evidence gates, validation, human approval and evaluation, documented in four public case studies.',
       'Two decades of the hard part: getting people to adopt a new way of working.',
     ],
@@ -337,7 +337,7 @@ export const lenses = [
     proof: [
       'Enabled and coached 30+ BDMs, in an audience of about 60, inside a program tied to 40% higher conversion and 30% faster ramp.',
       'Wrote the playbooks and ran recurring training, one-to-one coaching and the operating cadence behind them.',
-      'Led a team of 15 at Vessel Brand, mostly account executives; the team hit quota in about 88% of months.',
+      'Led a team of 15 at Vessel Brand, mostly account executives; the team hit quota in about 96% of months.',
     ],
     read: [
       { label: 'Visiativ: playbooks, coaching and the AI step', href: '#visiativ' },
@@ -368,7 +368,7 @@ export const lenses = [
     lit: ['right-choice', 'vessel-brand', 'visiativ'],
     need: 'For teams that need someone to lead people and own the number.',
     proof: [
-      'Director of Sales at Vessel Brand: a team of 15, mostly account executives carrying about $60K in monthly quota each; the team hit quota in about 88% of months.',
+      'Director of Sales at Vessel Brand: a team of 15, mostly account executives carrying about $60K in monthly quota each; the team hit quota in about 96% of months.',
       'Average deal size up about 35%, while personally managing a $2M+ account portfolio.',
       'Co-founded and ran a company that grew to 56 people, and won back customers lost to competitors within one to three months.',
     ],
@@ -394,7 +394,7 @@ export const personal = {
 // Hero: who, the lanes, and the proof row. Team and revenue proof first, AI last.
 export const profile = {
   lanes: ['Sales leadership', 'Enablement', 'Operations', 'AI programs'],
-  status: 'Relocating to North County San Diego (Carlsbad, Oceanside) now. Open to remote. Currently in Alameda, CA.',
+  status: 'Based in Oceanside, California (North County San Diego). Open to remote.',
   portraitAlt: 'Matthew Ralph, smiling, in a navy blazer over a white T-shirt',
 };
 
@@ -402,7 +402,7 @@ export const profile = {
 // then the number that shows it was solved. Same claims and scopes as the tour and "Sound familiar?". Each points at
 // the layer (role) it came from: hovering or focusing it lifts that layer out of the hero's stack; clicking opens its story.
 export const heroFixes: { problem: string; num: string; result: string; role: string }[] = [
-  { problem: 'Numbers that swing', num: '88%', result: 'of months my team hit quota; deal size up\u00a035%', role: 'vessel-brand' },
+  { problem: 'Numbers that swing', num: '96%', result: 'of months my team hit quota; deal size up\u00a035%', role: 'vessel-brand' },
   { problem: 'New tools, old habits', num: '5–10', result: 'minutes of research per lead, down from 20\u2060–\u206030', role: 'visiativ' },
   { problem: 'Customers drifting away', num: '+30%', result: 'recurring revenue across ~30 B2B accounts', role: 'apex-labs' },
   { problem: 'Starting from zero', num: '56', result: 'people in a company I co‑founded; ~90% of clients kept', role: 'right-choice' },
@@ -414,7 +414,7 @@ export const contact = {
   booking: 'https://calendly.com/sales-success_matt_ralph/meet-and-greet-with-matt-sig',
   linkedin: 'https://www.linkedin.com/in/salessuccess/',
   github: 'https://github.com/matt-rfs/matthew-ralph-work-samples',
-  location: 'Alameda, California',
+  location: 'Oceanside, California',
 };
 
 // The studio: the glass stack comes apart along one axis, one role at a time. One number per role, in real type.
@@ -454,13 +454,13 @@ export const moments: Moment[] = [
     role: 'vessel-brand',
     skill: 'Leading a sales team',
     num: '+35%',
-    line: 'average deal size. A team of 15, mostly AEs; it hit quota in about 88% of months.',
+    line: 'average deal size. A team of 15, mostly AEs; it hit quota in about 96% of months.',
     who: 'Director of Sales, Vessel Brand · 2021–2023',
   },
   {
     role: 'visiativ',
     skill: 'Enablement at scale',
-    from: '20–30',
+    from: '15–20',
     num: '5–10',
     line: 'minutes of research per lead. 30+ BDMs got that time back for selling.',
     who: 'Senior Business Development & Enablement Manager, Visiativ–ABGI · 2023–2024',
@@ -549,13 +549,13 @@ export const pitch: { problem: string; insight: string; proof: string; story: st
   {
     problem: 'We bought the AI tools. The team still does it the old way.',
     insight: 'It’s rarely the tool. People adopt what saves them time on Monday morning, so start with one step and make it theirs.',
-    proof: 'That’s how 30+ BDMs went from 20–30 minutes of research per lead to 5–10.',
+    proof: 'That’s how 30+ BDMs went from 15–20 minutes of research per lead to 5–10.',
     story: 'visiativ',
   },
   {
     problem: 'The talent is there, but the numbers swing month to month.',
     insight: 'Consistency comes from rhythm, not pressure: the same discovery, planning and coaching, every week.',
-    proof: 'My team of 15 hit quota in about 88% of months, and average deal size grew 35%.',
+    proof: 'My team of 15 hit quota in about 96% of months, and average deal size grew 35%.',
     story: 'vessel-brand',
   },
   {
@@ -612,7 +612,7 @@ export const frontDoors: Record<'general' | 'ai' | 'enablement', FrontDoor> = {
   ai: {
     path: '/ai/',
     title: 'Matthew Ralph: helping teams actually use AI',
-    description: 'I help teams actually use the AI they bought: 30+ BDMs adopted an AI research step I co-designed with IT, cutting research per lead from 20–30 minutes to 5–10. Four AI systems built hands-on, each with a case study.',
+    description: 'I help teams actually use the AI they bought: 30+ BDMs adopted an AI research step I co-designed with IT, cutting research per lead from 15–20 minutes to 5–10. Four AI systems built hands-on, each with a case study.',
     ogTitle: 'I help teams actually use the AI they bought.',
     ogDescription: 'Twenty years of getting people to adopt new ways of working. Now I build with AI hands-on, too.',
     lanes: ['AI programs', 'Enablement', 'Sales leadership', 'Operations'],
